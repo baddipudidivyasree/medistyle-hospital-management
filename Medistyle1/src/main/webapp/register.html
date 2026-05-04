@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Register - Athidhi Hospital</title>
+
+<style>
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial;
+
+    /* 🌌 Dark Gradient */
+    background: linear-gradient(135deg, #0f172a, #1e293b, #020617);
+    color: #e2e8f0;
+}
+
+/* ===== FORM ===== */
+form {
+    width: 340px;
+    margin: 100px auto;
+    text-align: center;
+
+    /* Glass effect */
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+
+    padding: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* ===== HEADING ===== */
+h2 {
+    color: #38bdf8;
+}
+
+/* ===== INPUT ===== */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 12px 0;
+
+    border-radius: 8px;
+    border: none;
+
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 10px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    color: white;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* ===== LINK TEXT ===== */
+p {
+    color: #94a3b8;
+}
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<form action="register" method="post">
+
+<h2>📝 Register</h2>
+
+<input name="username" placeholder="👤 Username" required>
+
+<input type="password" name="password" placeholder="🔑 Password" required>
+
+<button type="submit">🚀 Register</button>
+
+<p>Already have an account? <a href="login.html">🔐 Login</a></p>
+
+</form>
+
+</body>
+</html>

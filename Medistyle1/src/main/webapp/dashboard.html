@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Athidhi Hospital Dashboard</title>
+
+<style>
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial;
+
+    /* 🌌 Dark Gradient */
+    background: linear-gradient(135deg, #0f172a, #1e293b, #020617);
+    color: #e2e8f0;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(180deg, #020617, #0f172a);
+    position: fixed;
+    padding-top: 20px;
+    box-shadow: 2px 0 20px rgba(0,0,0,0.7);
+}
+
+.sidebar h3 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5f5;
+    padding: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.sidebar a:hover {
+    background: rgba(56,189,248,0.2);
+    border-left: 4px solid #38bdf8;
+    padding-left: 10px;
+}
+
+/* ===== MAIN ===== */
+.main {
+    margin-left: 240px;
+    text-align: center;
+    padding: 30px;
+}
+
+/* ===== HEADING ===== */
+h1 {
+    margin-top: 20px;
+    font-size: 32px;
+    color: #38bdf8;
+}
+
+.tagline {
+    font-size: 16px;
+    color: #94a3b8;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* ===== CARDS ===== */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    gap: 30px;
+}
+
+.card {
+    width: 220px;
+    height: 160px;
+
+    /* Glass effect */
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: #e2e8f0;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.05);
+    background: rgba(56,189,248,0.2);
+}
+
+/* ===== ICON ===== */
+.icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* ===== FOOTER TEXT ===== */
+.footer {
+    margin-top: 40px;
+    color: #64748b;
+    font-size: 14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ===== SIDEBAR ===== -->
+<div class="sidebar">
+    <h3>👤 User Panel</h3>
+
+    <a href="#">👤 Profile</a>
+    <a href="updateProfile.html">✏️ Update Profile</a>
+    <a href="deleteAccount">🗑 Delete Account</a>
+    <a href="logout">🚪 Logout</a>
+</div>
+
+<!-- ===== MAIN ===== -->
+<div class="main">
+
+    <h1>🏥 Athidhi Hospital</h1>
+
+    <p class="tagline">
+        "Your Health, Our Mission 💙 | Care You Can Trust"
+    </p>
+
+    <p style="color:#94a3b8; margin-top:10px;">
+        Book appointments easily and avoid last-minute rush ⏱️
+    </p>
+
+    <!-- ===== CARDS ===== -->
+    <div class="container">
+
+        <a href="book.html" class="card">
+            <div class="icon">➕</div>
+            <div>Book Appointment</div>
+        </a>
+
+        <a href="view" class="card">
+            <div class="icon">📋</div>
+            <div>View Appointments</div>
+        </a>
+
+        <a href="update.html" class="card">
+            <div class="icon">✏️</div>
+            <div>Update Appointment</div>
+        </a>
+
+        <a href="delete.html" class="card">
+            <div class="icon">❌</div>
+            <div>Cancel Appointment</div>
+        </a>
+
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer">
+        © 2026 Athidhi Hospital | Designed for Better Care 💙
+    </div>
+
+</div>
+
+</body>
+</html>

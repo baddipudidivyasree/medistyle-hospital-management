@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Payment - Athidhi Hospital</title>
+
+<style>
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial;
+
+    /* 🌌 Dark Gradient */
+    background: linear-gradient(135deg, #0f172a, #1e293b, #020617);
+    color: #e2e8f0;
+    text-align: center;
+}
+
+/* ===== BOX ===== */
+.box {
+    width: 320px;
+    margin: 120px auto;
+
+    /* Glass effect */
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+
+    padding: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* ===== HEADING ===== */
+h2 {
+    color: #38bdf8;
+}
+
+/* ===== IMAGE ===== */
+img {
+    width: 160px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* ===== TEXT ===== */
+p {
+    color: #94a3b8;
+}
+
+/* ===== BUTTON ===== */
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    color: white;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>💳 Pay ₹200</h2>
+
+    <!-- QR -->
+    <img src="images/qr.jpeg" alt="QR Code">
+
+    <p>Scan & complete your payment securely</p>
+
+    <form action="book" method="post">
+        <input type="hidden" name="name" id="name">
+        <input type="hidden" name="doctor" id="doctor">
+        <input type="hidden" name="date" id="date">
+        <input type="hidden" name="payment" value="Paid">
+
+        <button type="submit">✅ Payment Done</button>
+    </form>
+
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("name").value = params.get("name");
+document.getElementById("doctor").value = params.get("doctor");
+document.getElementById("date").value = params.get("date");
+</script>
+
+</body>
+</html>
